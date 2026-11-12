@@ -1,0 +1,16 @@
+t5_traingdm_row        numpy_legacy:uniform   offset 530: max residual 2.8e-07  offset 2931: max residual 8.5e-05
+t5_traingdm_row        matlab:normal          offset 2695: max residual 9.5e-05  offset 12291: max residual 0.00011
+t6_predictive          numpy_legacy:uniform   offset 486: max residual 0.065  offset 981: max residual 0.067
+t6_predictive          matlab:normal          offset 14411: max residual 0.066  offset 7446: max residual 0.073
+t6_pred_minus_actual   numpy_legacy:uniform   offset 9547: max residual 0.016  offset 2123: max residual 0.017
+t6_pred_minus_actual   matlab:normal          offset 14395: max residual 0.017  offset 9331: max residual 0.018
+t6_actual              numpy_legacy:uniform   offset 14749: max residual 0.05  offset 11904: max residual 0.058
+t6_actual              matlab:normal          offset 14411: max residual 0.042  offset 10392: max residual 0.065
+t4_predictive          numpy_legacy:uniform   offset 15570: max residual 0.052  offset 5991: max residual 0.053
+t4_predictive          matlab:normal          offset 75: max residual 0.044  offset 298: max residual 0.054
+t4_ucl                 numpy_legacy:uniform   offset 11188: max residual 0.1  offset 5991: max residual 0.11
+t4_ucl                 matlab:normal          offset 75: max residual 0.1  offset 298: max residual 0.11
+t4_lcl                 numpy_legacy:uniform   offset 10970: max residual 0.02  offset 1970: max residual 0.022
+t4_lcl                 matlab:normal          offset 1038: max residual 0.02  offset 10036: max residual 0.024
+t4_pred_minus_actual   numpy_legacy:uniform   offset 5127: max residual 0.029  offset 6495: max residual 0.033
+t4_pred_minus_actual   matlab:normal          offset 13629: max residual 0.031  offset 9508: max residual 0.031
