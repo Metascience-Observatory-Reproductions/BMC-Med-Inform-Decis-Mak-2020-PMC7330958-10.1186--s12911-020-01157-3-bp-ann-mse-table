@@ -1,3 +1,3 @@
-1 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1186--s12911-020-01157-3/BMCMedInformDecisMak-2020-PMC7330958-10.1186--s12911-020-01157-3-bp-ann-mse-table/screen/out with 1 workers (GPU) (deep)
-  HIT tier 2: /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1186--s12911-020-01157-3/BMCMedInformDecisMak-2020-PMC7330958-10.1186--s12911-020-01157-3-bp-ann-mse-table/screen/uncovered_columns.csv
+1 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1186--s12911-020-01157-3/BMC-Med-Inform-Decis-Mak-2020-PMC7330958-10.1186--s12911-020-01157-3-bp-ann-mse-table/screen/out with 1 workers (GPU) (deep)
+  HIT tier 2: /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1186--s12911-020-01157-3/BMC-Med-Inform-Decis-Mak-2020-PMC7330958-10.1186--s12911-020-01157-3-bp-ann-mse-table/screen/uncovered_columns.csv
 [    3.9s] 1/1 tier 2=1
