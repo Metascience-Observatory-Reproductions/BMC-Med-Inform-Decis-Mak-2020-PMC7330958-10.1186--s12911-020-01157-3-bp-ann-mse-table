@@ -235,7 +235,7 @@ cover the rest of the reproduction.
 | `replay.m`, `mt19937_seed5489_state.txt` | the same recipe in MATLAB / GNU Octave |
 | `checks.py` | checks that need no generator: row intervals, the optimum, Table 7 against Tables 3, 4 and 6 |
 | `compare.csv` | Algorithm, neurons, stream position, published, generator output before rounding, diff (published − generated) |
-| `screen/` | the `rngdetect` screen of columns the original findings did not cover (`uncovered_columns.csv`, `out/`, `screen_log.txt`) and the seed-5489 offset scan (`seed5489_scan.py`, `seed5489_scan.txt`) |
+| `screen/` | the `rngdetect` screen of columns the original findings did not cover (`uncovered_columns.csv`, `out/`) and the seed-5489 offset scan (`seed5489_scan.py`, `seed5489_scan.txt`) |
 | `sources/` | local reference material; not committed (see `.gitignore`) |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.m` (MATLAB/Octave), and the `compare.csv` they write |
 
