@@ -50,13 +50,18 @@ random selection of three years of data quoted above; it does not describe the M
 ```matlab
 rng('default')                       % or a fresh MATLAB session (Mersenne Twister, seed 5489)
 rand(520, 1);                        % 520 earlier draws, not found in the paper
+names = {'Traingd','Traingdm','Traingda','Traingdx','Trainrp','Traincgf', ...
+         'Traincgp','Traincgb','Trainscg','Trainoss','Trainlm'};   % Table 5 rows, in table order
 lo    = [0.27 0.0027 0.0027 0.0027 0.0037 0.0027 0.0027 0.0027 0.0037 0.0024 0.002];
 width = [0.81 0.0008 0.0008 0.0018 0.0008 0.0018 0.0018 0.0018 0.0008 0.0011 0.0005];
 T = zeros(11, 10);
-for k = 1:11                         % Traingd, Traingdm, ..., Trainlm, in table order
-  T(k, :) = lo(k) + width(k) * rand(1, 10);   % hidden neurons 3..12
+for k = 1:11                         % one row per training function, draws 520-629 in blocks of 10
+  T(k, :) = lo(k) + width(k) * rand(1, 10);   % hidden neurons 3-12
 end
-% printed with 6 decimals; Table 5 then shows T, except T(11,4)
+for k = 1:11                         % print Table 5 with 6 decimals
+  fprintf('%-9s', names{k}); fprintf(' %.6f', T(k, :)); fprintf('\n');
+end
+% Table 5 shows T at 6 decimals, except T(11,4)
 ```
 
 - **109 of 110 cells reproduced** at the printed 6 decimals, in every row and every column.
